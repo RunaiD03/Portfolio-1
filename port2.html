@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SRIJITA DAS - Portfolio</title>
+<style>
+    body {
+        background-color: #0d0d0d;
+        color: white;
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    header {
+        text-align: center;
+        padding: 20px;
+        border-bottom: 1px solid cyan;
+        box-shadow: 0 0 15px cyan;
+    }
+
+    header h1 {
+        font-size: 2.5rem;
+        color: cyan;
+        margin: 0;
+    }
+
+    header p {
+        font-size: 1rem;
+        color: #88ffff;
+        margin: 5px 0 0;
+    }
+
+    section {
+        max-width: 900px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+
+    /* About Section */
+    .about {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(8px);
+        border-radius: 15px;
+        box-shadow: 0 0 25px cyan;
+        padding: 20px;
+    }
+
+    .about img {
+        width: 280px;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid cyan;
+        box-shadow: 0 0 15px cyan;
+    }
+
+    .about-text {
+        flex: 1;
+    }
+
+    /* Skills */
+    .skills ul {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .skills li {
+        background: rgba(0, 255, 255, 0.1);
+        border: 1px solid cyan;
+        padding: 8px 15px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        transition: 0.3s;
+    }
+
+    .skills li:hover {
+        background: rgba(0, 255, 255, 0.2);
+        transform: scale(1.05);
+    }
+
+    /* Projects */
+    .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .project {
+        background: rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(6px);
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px cyan;
+        transition: 0.3s;
+    }
+
+    .project:hover {
+        transform: scale(1.05);
+    }
+
+    .project img {
+        width: 100%;
+        border-radius: 5px;
+        border: 1px solid cyan;
+    }
+
+    /* Resume link */
+    .resume a {
+        display: inline-block;
+        background: cyan;
+        color: black;
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .resume a:hover {
+        background: #00e6e6;
+    }
+
+    /* Contact */
+    .contact p {
+        margin: 5px 0;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 15px;
+        border-top: 1px solid cyan;
+        box-shadow: 0 0 15px cyan;
+        color: #88ffff;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Srijita Das</h1>
+    <p>Web Developer | CSE Student | Tech Enthusiast</p>
+</header>
+
+<section class="about">
+    <img src="" alt="Srijita Das">
+    <div class="about-text">
+        <h2>About Me</h2>
+        <p>Hello! I'm Srijita Das, a Computer Science student passionate about web development, AI, and problem-solving. I enjoy building creative, user-friendly, and responsive applications that solve real-world problems.</p>
+    </div>
+</section>
+
+<section class="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Java</li>
+        <li>C++</li>
+    </ul>
+</section>
+
+<section class="projects">
+    <h2>Projects</h2>
+    <div class="project">
+        <img src="project1.jpg" alt="Project 1">
+        <h3>Portfolio Website</h3>
+        <p>A responsive portfolio website showcasing my work and skills.</p>
+    </div>
+    <div class="project">
+        <img src="project2.jpg" alt="Project 2">
+        <h3>Calculator App</h3>
+        <p>A dark-themed calculator with a modern UI and smooth animations.</p>
+    </div>
+</section>
+
+<section class="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf" download>Download My Resume</a>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email: srijita_dascse2024@msit..edu.in</p>
+    <p>Phone: +91 9883055351</p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Srijita Das | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
